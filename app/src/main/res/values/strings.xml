@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Pomodoro Timer</string>
+
+    <!-- Landing Page -->
+    <string name="landing_title">Pomodoro Timer</string>
+    <string name="landing_subtitle">Belajar Lebih Terkontrol</string>
+    <string name="landing_button_get_started">Mulai</string>
+
+    <!-- Login -->
+    <string name="login_title">Login</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Login</string>
+    <string name="login_register_text">Belum punya akun? Daftar</string>
+
+    <!-- Register -->
+    <string name="register_title">Daftar Akun Baru</string>
+    <string name="register_confirm_password">Konfirmasi Password</string>
+    <string name="register_button">Daftar</string>
+    <string name="register_login_text">Sudah punya akun? Login</string>
+
+    <!-- Timer -->
+    <string name="timer_title">Timer Belajar</string>
+    <string name="timer_study_duration">Durasi Belajar</string>
+    <string name="timer_break_duration">Durasi Istirahat</string>
+    <string name="timer_button_start_belajar">MULAI BELAJAR</string>
+    <string name="timer_button_pause">Pause</string>
+    <string name="timer_button_resume">Resume</string>
+    <string name="timer_button_skip">Skip</string>
+    <string name="timer_preset_cepat">Preset Cepat</string>
+
+    <!-- Preset -->
+    <string name="preset_title">Preset Timer</string>
+    <string name="preset_add">Tambah Preset</string>
+    <string name="preset_name">Nama Preset</string>
+    <string name="preset_category">Kategori</string>
+    <string name="preset_save">Simpan</string>
+    <string name="preset_delete">Hapus</string>
+    <string name="preset_edit">Edit</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">Statistik</string>
+    <string name="statistics_today">Hari Ini</string>
+    <string name="statistics_week">Minggu Ini</string>
+    <string name="statistics_month">Bulan Ini</string>
+    <string name="statistics_total_sessions">Total Sesi</string>
+    <string name="statistics_average_duration">Rata-rata Durasi</string>
+    <string name="statistics_streak">Streak</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil Saya</string>
+    <string name="profile_change_photo">Ganti Foto</string>
+    <string name="profile_username">Username</string>
+    <string name="profile_change_username">Ubah Username</string>
+    <string name="profile_change_password">Ubah Password</string>
+    <string name="profile_vibrate">Getar</string>
+    <string name="profile_ringtone">Ringtone</string>
+    <string name="profile_logout">Logout</string>
+
+    <!-- Goals -->
+    <string name="goals_title">Target Harian</string>
+    <string name="goals_daily_target">Target Hari Ini</string>
+    <string name="goals_set_target">Set Target</string>
+    <string name="goals_weekly_target">Target Mingguan</string>
+    <string name="goals_progress">Progress</string>
+    <string name="goals_achieved">Tercapai!</string>
+
+    <!-- Bottom Navigation -->
+    <string name="bottom_nav_timer">Timer</string>
+    <string name="bottom_nav_preset">Preset</string>
+    <string name="bottom_nav_statistics">Statistik</string>
+    <string name="bottom_nav_profile">Profil</string>
+    <string name="bottom_nav_goals">Target</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow hitam paling luar (tebal) -->
+    <item android:bottom="10dp" android:left="10dp" android:right="2dp" android:top="2dp">
+        <shape>
+            <solid android:color="#40000000" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+    <!-- Shadow maroon medium -->
+    <item android:bottom="6dp" android:left="6dp" android:right="1dp" android:top="1dp">
+        <shape>
+            <solid android:color="#30800000" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+    <!-- Shadow hitam soft -->
+    <item android:bottom="3dp" android:left="3dp" android:right="0dp" android:top="0dp">
+        <shape>
+            <solid android:color="#20000000" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+    <!-- Card putih bersih -->
+    <item>
+        <shape>
+            <solid android:color="@color/card_background" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+</layer-list>

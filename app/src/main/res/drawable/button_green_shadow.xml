@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow hitam tebal -->
+    <item android:bottom="6dp" android:left="6dp" android:right="2dp" android:top="0dp">
+        <shape>
+            <solid android:color="#60000000" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+    <!-- Shadow hijau gelap -->
+    <item android:bottom="3dp" android:left="3dp" android:right="1dp" android:top="0dp">
+        <shape>
+            <solid android:color="#402D6A2F" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+    <!-- Button hijau -->
+    <item android:bottom="1dp" android:left="1dp" android:right="1dp" android:top="1dp">
+        <shape>
+            <solid android:color="#4CAF50" />
+            <corners android:radius="13dp" />
+        </shape>
+    </item>
+</layer-list>

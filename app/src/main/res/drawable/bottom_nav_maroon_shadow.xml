@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow hitam tebal atas -->
+    <item android:bottom="4dp" android:left="0dp" android:right="0dp" android:top="-4dp">
+        <shape>
+            <solid android:color="#40000000" />
+        </shape>
+    </item>
+    <!-- Shadow maroon -->
+    <item android:bottom="2dp" android:left="0dp" android:right="0dp" android:top="-2dp">
+        <shape>
+            <solid android:color="#30800000" />
+        </shape>
+    </item>
+    <!-- Background putih untuk bottom nav -->
+    <item>
+        <shape>
+            <solid android:color="@color/card_background" />
+        </shape>
+    </item>
+</layer-list>
