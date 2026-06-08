@@ -24,7 +24,7 @@
                 android:id="@+id/tv_preset_name"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Pomodoro 25/5"
+                android:text="DeepFocus 25/5"
                 android:textSize="16sp"
                 android:textStyle="bold"
                 android:textColor="@color/maroon" />

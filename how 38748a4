@@ -1,0 +1,186 @@
+[33mcommit 607c1baf84bcb0455e74c97010aea13274a497af[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: zegow8 <EMAIL_ZEGOW8>
+Date:   Tue May 26 14:26:01 2026 +0700
+
+    first commit
+
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mnew file mode 100644[m
+[1mindex 0000000..aa724b7[m
+[1m--- /dev/null[m
+[1m+++ b/.gitignore[m
+[36m@@ -0,0 +1,15 @@[m
+[32m+[m[32m*.iml[m
+[32m+[m[32m.gradle[m
+[32m+[m[32m/local.properties[m
+[32m+[m[32m/.idea/caches[m
+[32m+[m[32m/.idea/libraries[m
+[32m+[m[32m/.idea/modules.xml[m
+[32m+[m[32m/.idea/workspace.xml[m
+[32m+[m[32m/.idea/navEditor.xml[m
+[32m+[m[32m/.idea/assetWizardSettings.xml[m
+[32m+[m[32m.DS_Store[m
+[32m+[m[32m/build[m
+[32m+[m[32m/captures[m
+[32m+[m[32m.externalNativeBuild[m
+[32m+[m[32m.cxx[m
+[32m+[m[32mlocal.properties[m
+[1mdiff --git a/.idea/.gitignore b/.idea/.gitignore[m
+[1mnew file mode 100644[m
+[1mindex 0000000..26d3352[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/.gitignore[m
+[36m@@ -0,0 +1,3 @@[m
+[32m+[m[32m# Default ignored files[m
+[32m+[m[32m/shelf/[m
+[32m+[m[32m/workspace.xml[m
+[1mdiff --git a/.idea/AndroidProjectSystem.xml b/.idea/AndroidProjectSystem.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..4a53bee[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/AndroidProjectSystem.xml[m
+[36m@@ -0,0 +1,6 @@[m
+[32m+[m[32m<?xml version="1.0" encoding="UTF-8"?>[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="AndroidProjectSystem">[m
+[32m+[m[32m    <option name="providerId" value="com.android.tools.idea.GradleProjectSystem" />[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/compiler.xml b/.idea/compiler.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..b86273d[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/compiler.xml[m
+[36m@@ -0,0 +1,6 @@[m
+[32m+[m[32m<?xml version="1.0" encoding="UTF-8"?>[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="CompilerConfiguration">[m
+[32m+[m[32m    <bytecodeTargetLevel target="21" />[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/deploymentTargetSelector.xml b/.idea/deploymentTargetSelector.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..b268ef3[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/deploymentTargetSelector.xml[m
+[36m@@ -0,0 +1,10 @@[m
+[32m+[m[32m<?xml version="1.0" encoding="UTF-8"?>[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="deploymentTargetSelector">[m
+[32m+[m[32m    <selectionStates>[m
+[32m+[m[32m      <SelectionState runConfigName="app">[m
+[32m+[m[32m        <option name="selectionMode" value="DROPDOWN" />[m
+[32m+[m[32m      </SelectionState>[m
+[32m+[m[32m    </selectionStates>[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/gradle.xml b/.idea/gradle.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..639c779[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/gradle.xml[m
+[36m@@ -0,0 +1,19 @@[m
+[32m+[m[32m<?xml version="1.0" encoding="UTF-8"?>[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="GradleMigrationSettings" migrationVersion="1" />[m
+[32m+[m[32m  <component name="GradleSettings">[m
+[32m+[m[32m    <option name="linkedExternalProjectsSettings">[m
+[32m+[m[32m      <GradleProjectSettings>[m
+[32m+[m[32m        <option name="testRunner" value="CHOOSE_PER_TEST" />[m
+[32m+[m[32m        <option name="externalProjectPath" value="$PROJECT_DIR$" />[m
+[32m+[m[32m        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />[m
+[32m+[m[32m        <option name="modules">[m
+[32m+[m[32m          <set>[m
+[32m+[m[32m            <option value="$PROJECT_DIR$" />[m
+[32m+[m[32m            <option value="$PROJECT_DIR$/app" />[m
+[32m+[m[32m          </set>[m
+[32m+[m[32m        </option>[m
+[32m+[m[32m      </GradleProjectSettings>[m
+[32m+[m[32m    </option>[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/material_theme_project_new.xml b/.idea/material_theme_project_new.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..0dc2375[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/material_theme_project_new.xml[m
+[36m@@ -0,0 +1,12 @@[m
+[32m+[m[32m<?xml version="1.0" encoding="UTF-8"?>[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="MaterialThemeProjectNewConfig">[m
+[32m+[m[32m    <option name="metadata">[m
+[32m+[m[32m      <MTProjectMetadataState>[m
+[32m+[m[32m        <option name="migrated" value="true" />[m
+[32m+[m[32m        <option name="pristineConfig" value="false" />[m
+[32m+[m[32m        <option name="userId" value="1fbb6f42:19802e3f251:-7fd4" />[m
+[32m+[m[32m      </MTProjectMetadataState>[m
+[32m+[m[32m    </option>[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/migrations.xml b/.idea/migrations.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..f8051a6[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/migrations.xml[m
+[36m@@ -0,0 +1,10 @@[m
+[32m+[m[32m<?xml version="1.0" encoding="UTF-8"?>[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="ProjectMigrations">[m
+[32m+[m[32m    <option name="MigrateToGradleLocalJavaHome">[m
+[32m+[m[32m      <set>[m
+[32m+[m[32m        <option value="$PROJECT_DIR$" />[m
+[32m+[m[32m      </set>[m
+[32m+[m[32m    </option>[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/misc.xml b/.idea/misc.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..b2c751a[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/misc.xml[m
+[36m@@ -0,0 +1,9 @@[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="ExternalStorageConfigurationManager" enabled="true" />[m
+[32m+[m[32m  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK">[m
+[32m+[m[32m    <output url="file://$PROJECT_DIR$/build/classes" />[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m  <component name="ProjectType">[m
+[32m+[m[32m    <option name="id" value="Android" />[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/runConfigurations.xml b/.idea/runConfigurations.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..16660f1[m
+[1m--- /dev/null[m
+[1m+++ b/.idea/runConfigurations.xml[m
+[36m@@ -0,0 +1,17 @@[m
+[32m+[m[32m<?xml version="1.0" encoding="UTF-8"?>[m
+[32m+[m[32m<project version="4">[m
+[32m+[m[32m  <component name="RunConfigurationProducerService">[m
+[32m+[m[32m    <option name="ignoredProducers">[m
+[32m+[m[32m      <set>[m
+[32m+[m[32m        <option value="com.intellij.execution.junit.AbstractAllInDirectoryConfigurationProducer" />[m
+[32m+[m[32m        <option value="com.intellij.execution.junit.AllInPackageConfigurationProducer" />[m
+[32m+[m[32m        <option value="com.intellij.execution.junit.PatternConfigurationProducer" />[m
+[32m+[m[32m        <option value="com.intellij.execution.junit.TestInClassConfigurationProducer" />[m
+[32m+[m[32m        <option value="com.intellij.execution.junit.UniqueIdConfigurationProducer" />[m
+[32m+[m[32m        <option value="com.intellij.execution.junit.testDiscovery.JUnitTestDiscoveryConfigurationProducer" />[m
+[32m+[m[32m        <option value="org.jetbrains.kotlin.idea.junit.KotlinJUnitRunConfigurationProducer" />[m
+[32m+[m[32m        <option value="org.jetbrains.kotlin.idea.junit.KotlinPatternConfigurationProducer" />[m
+[32m+[m[32m      </set>[m
+[32m+[m[32m    </option>[m
+[32m+[m[32m  </component>[m
+[32m+[m[32m</project>[m
+\ No newline at end of file[m
+[1mdiff --git a/.idea/vcs.xml b/.idea/vcs.xml[m
+[1mnew file mode 100644[m
+[1mindex 0000000..94a25f7[m
+[1m--- /dev/null[m
+[1m+++ b
